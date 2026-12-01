@@ -1,5 +1,7 @@
 # 三角洲每日资讯
 
+[한국어 README](README.ko.md)
+
 一个查询《三角洲行动》每日地图密码和点位的静态网页。打开页面即可查看六张地图的四位密码，点击地图名称可查看对应的点位说明和配图。
 
 [打开三角洲每日资讯](https://carrotboss271-hash.github.io/Delta-Daily-News/)
